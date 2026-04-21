@@ -1,0 +1,17 @@
+1776741018847	geckodriver	INFO	Listening on 127.0.0.1:60591
+1776741021950	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "60592" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Elite\\AppData\\Local\\Temp\\rust_mozprofileEkA0BN"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1776741022394	Marionette	INFO	Marionette enabled
+1776741022496	Marionette	INFO	Listening on port 60599
+Read port: 60599
+WebDriver BiDi listening on ws://127.0.0.1:60592
+1776741022633	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1776741035760	Marionette	INFO	Stopped listening on port 60599
+Dynamically enable window occlusion 1
+console.error: "Failed to fetch https://spocs.getpocket.com/user:" "NetworkError when attempting to fetch resource."
+console.error: (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: (new Error("OHTTP was configured for https://ads.mozilla.org/v1/delete_user but we couldn't fetch a valid config", "moz-src:///browser/modules/ContextId.sys.mjs", 234))
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://gre/modules/ObliviousHTTP.sys.mjs, line 117: NS_ERROR_XPC_CANT_CONVERT_PRIMITIVE_TO_ARRAY: Cannot convert primitive JavaScript value into an array arg 2 [nsIObliviousHttpService.newChannel]
